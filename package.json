@@ -21,6 +21,7 @@
   },
   "homepage": "https://github.com/abdulloh1-oss/api-pagination-tool#readme",
   "devDependencies": {
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
   }
 }
